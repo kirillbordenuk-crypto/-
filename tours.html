@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Travel — туры</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="tours">
+    <div class="cursor-light" id="cursorLight"></div>
+    <div class="stars" id="stars"></div>
+
+    <header class="header">
+        <a class="logo" href="index.html">🚀 Nova Travel</a>
+        <nav class="nav">
+            <a href="index.html">Главная</a>
+            <a class="active" href="tours.html">Туры</a>
+            <a href="contacts.html">Контакты</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="panel page-title">
+            <p class="tag">Каталог направлений</p>
+            <h1>Выберите космический тур</h1>
+            <p class="lead">Наведите мышь на карточку, чтобы увидеть анимацию. Нажимайте стрелки ← и →, чтобы менять выделенный тур.</p>
+        </section>
+
+        <section class="tour-controls panel small-panel">
+            <button class="button ghost" id="prevTour">← Предыдущий</button>
+            <div class="selected-info" id="selectedInfo">Выбран тур: Лунный уикенд</div>
+            <button class="button ghost" id="nextTour">Следующий →</button>
+        </section>
+
+        <section class="tour-grid" id="tourGrid">
+            <article class="tour-card tilt-card selected" tabindex="0" data-name="Лунный уикенд" data-price="от 499 кредитов">
+                <div class="tour-emoji">🌕</div>
+                <h2>Лунный уикенд</h2>
+                <p>Краткое путешествие по кратерам Луны с виртуальной прогулкой по поверхности.</p>
+                <strong>от 499 кредитов</strong>
+            </article>
+            <article class="tour-card tilt-card" tabindex="0" data-name="Марсианская экспедиция" data-price="от 899 кредитов">
+                <div class="tour-emoji">🔴</div>
+                <h2>Марсианская экспедиция</h2>
+                <p>Панорамный маршрут по красной планете, каньонам и исследовательским базам.</p>
+                <strong>от 899 кредитов</strong>
+            </article>
+            <article class="tour-card tilt-card" tabindex="0" data-name="Кольца Сатурна" data-price="от 1299 кредитов">
+                <div class="tour-emoji">🪐</div>
+                <h2>Кольца Сатурна</h2>
+                <p>Самый зрелищный тур с полётом вдоль ледяных колец и сияющих спутников.</p>
+                <strong>от 1299 кредитов</strong>
+            </article>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Подсказка: клавиши <b>←</b> и <b>→</b> переключают туры, <b>Enter</b> выбирает карточку в фокусе.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

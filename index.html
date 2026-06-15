@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Travel — промо-сайт космических туров</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+    <div class="cursor-light" id="cursorLight"></div>
+    <div class="stars" id="stars"></div>
+
+    <header class="header">
+        <a class="logo" href="index.html">🚀 Nova Travel</a>
+        <nav class="nav">
+            <a class="active" href="index.html">Главная</a>
+            <a href="tours.html">Туры</a>
+            <a href="contacts.html">Контакты</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero panel">
+            <div class="hero-text">
+                <p class="tag">Итоговый проект JavaScript DOM</p>
+                <h1>Промо-сайт космических путешествий</h1>
+                <p class="lead">
+                    Nova Travel предлагает виртуальные туры к Луне, Марсу и далёким туманностям.
+                    На сайте есть многостраничная структура, интерактивные карточки, анимации мыши и клавиатуры.
+                </p>
+                <div class="hero-actions">
+                    <a class="button" href="tours.html">Выбрать тур</a>
+                    <button class="button ghost" id="launchBtn">Запустить ракету</button>
+                </div>
+                <p class="hint">Клавиши: <b>Space</b> — запуск ракеты, <b>1</b>/<b>2</b>/<b>3</b> — переход по страницам, <b>S</b> — звёзды.</p>
+            </div>
+            <div class="rocket-zone" id="rocketZone" aria-label="Анимация ракеты">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="planet">🌕</div>
+                <div class="rocket" id="rocket">🚀</div>
+            </div>
+        </section>
+
+        <section class="features">
+            <article class="feature-card tilt-card">
+                <span>🌌</span>
+                <h2>Динамический фон</h2>
+                <p>Световое пятно и параллакс реагируют на движение мыши.</p>
+            </article>
+            <article class="feature-card tilt-card">
+                <span>⌨️</span>
+                <h2>Клавиатура</h2>
+                <p>Горячие клавиши запускают анимации и переходы между страницами.</p>
+            </article>
+            <article class="feature-card tilt-card">
+                <span>🖱️</span>
+                <h2>События мыши</h2>
+                <p>Карточки наклоняются, кнопки подсвечиваются, элементы двигаются.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Nova Travel. Учебный многостраничный промо-сайт.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

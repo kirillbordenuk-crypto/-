@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Travel — контакты</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contacts">
+    <div class="cursor-light" id="cursorLight"></div>
+    <div class="stars" id="stars"></div>
+
+    <header class="header">
+        <a class="logo" href="index.html">🚀 Nova Travel</a>
+        <nav class="nav">
+            <a href="index.html">Главная</a>
+            <a href="tours.html">Туры</a>
+            <a class="active" href="contacts.html">Контакты</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="panel page-title">
+            <p class="tag">Связаться с нами</p>
+            <h1>Забронировать виртуальный полёт</h1>
+            <p class="lead">Заполните форму. Поля подсвечиваются при вводе, а отправка показывает DOM-анимацию.</p>
+        </section>
+
+        <section class="contact-layout">
+            <form class="contact-form panel" id="contactForm">
+                <label>
+                    Ваше имя
+                    <input type="text" id="nameInput" placeholder="Например: Кирилл" required>
+                </label>
+                <label>
+                    Направление
+                    <select id="tourSelect">
+                        <option>Лунный уикенд</option>
+                        <option>Марсианская экспедиция</option>
+                        <option>Кольца Сатурна</option>
+                    </select>
+                </label>
+                <label>
+                    Комментарий
+                    <textarea id="messageInput" placeholder="Напишите пожелания к туру"></textarea>
+                </label>
+                <button class="button" type="submit">Отправить заявку</button>
+                <p class="hint">Клавиша <b>Enter</b> в поле имени отправляет форму. Клавиша <b>Escape</b> очищает форму.</p>
+            </form>
+
+            <aside class="panel message-box" id="messageBox">
+                <div class="big-icon" id="messageIcon">📡</div>
+                <h2>Ожидаем заявку</h2>
+                <p>После отправки здесь появится сообщение.</p>
+            </aside>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Nova Travel — учебный сайт для закрепления JavaScript DOM.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
